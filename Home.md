@@ -1,0 +1,2 @@
+This wiki is specifically about the Pixel.js job in [Rodan](https://github.com/DDMAL/Rodan).
+For general information on how to use Pixel.js, consult the [main Pixel.js wiki](https://github.com/DDMAL/Pixel.js/wiki).
